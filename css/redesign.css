@@ -172,3 +172,32 @@ footer a:hover{color:var(--c-gold)}
 
 #cmp2,.cmp-shell,.cmp-grid>*{min-width:0;max-width:100%}
 .cmp-shell .fchips{max-width:100%}
+
+/* ===== Page navigation ===== */
+.pgbar{position:sticky;top:68px;z-index:18;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 6px 18px rgba(14,47,54,.06)}
+.pg-in-wrap{display:flex;align-items:center;gap:var(--s3);padding-top:var(--s3);padding-bottom:var(--s3)}
+.pg-tabs{display:flex;gap:var(--s2);flex:1;justify-content:center;flex-wrap:wrap}
+.pg-tab{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:700 14.5px 'Plus Jakarta Sans',Inter,sans-serif;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .2s}
+.pg-tab:hover{transform:translateY(-1px);border-color:var(--em)}
+.pg-tab .ico{width:18px;height:18px}
+.pg-tab.on{background:var(--c-teal);color:#F7F4EC;border-color:var(--c-teal);box-shadow:0 6px 16px rgba(14,47,54,.2)}
+:root[data-theme="dark"] .pg-tab.on{background:var(--c-gold);color:var(--c-teal);border-color:var(--c-gold)}
+.pg-tab:focus-visible,.pg-arrow:focus-visible{outline:3px solid var(--c-gold);outline-offset:2px}
+.pg-arrow{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--c-teal);font:700 13.5px 'Plus Jakarta Sans',Inter,sans-serif;cursor:pointer;flex:none;transition:background .2s,border-color .2s}
+.pg-arrow:hover{background:var(--bg);border-color:var(--em)}
+:root[data-theme="dark"] .pg-arrow{color:var(--head)}
+.pg-arrow .ico{width:16px;height:16px}
+.pg-meta{display:flex;align-items:center;gap:var(--s4);padding-bottom:var(--s3)}
+.pg-count{font-size:13px;font-weight:600;color:var(--mute);white-space:nowrap}
+.pg-track{flex:1;height:4px;border-radius:4px;background:var(--line);overflow:hidden}
+.pg-fill{display:block;height:100%;width:25%;background:linear-gradient(90deg,var(--c-emerald),var(--c-gold));border-radius:4px;transition:width .5s var(--ease)}
+section.pg-in{animation:pageIn .45s var(--ease) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:720px){
+  .pg-arrow span{display:none}
+  .pg-in-wrap{gap:var(--s2)}
+  .pg-tab span{display:none}
+  .pg-tab{padding:10px 12px}
+  .pg-count{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){section.pg-in,.pg-fill,.pg-tab{animation:none!important;transition:none!important}}

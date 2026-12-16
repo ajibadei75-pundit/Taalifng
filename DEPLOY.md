@@ -94,3 +94,8 @@ Not included: AI-generated advice (needs a server key), salary ranges and studen
 - Tech skills and a 12-month roadmap for each field, using free resources (Khan Academy, freeCodeCamp, Google Digital Garage, Microsoft Learn, Kaggle Learn, Harvard CS50, MDN, Elements of AI). Check each resource page before sending students.
 - Courses not in the list: "Get an unverified AI overview" (marked unverified) or "Request this course". Requests are saved to course_requests. An admin page for reviewing requests is not built yet.
 - Database: course_requests table added, anyone can submit, only administrators can read.
+
+## Page navigation
+- The public site is organised into four pages: Home, Learn, Support and About. A bar under the header has page buttons, previous and next buttons, a page counter and a progress line. Arrow keys work on the page buttons, and Alt+Left and Alt+Right move between pages.
+- Links and deep links (for example #compass or #contact) open the right page and scroll to the section. Sections without content stay hidden.
+- Checked on desktop and phone: page switching, links, empty sections, no horizontal overflow, no errors.
