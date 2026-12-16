@@ -1,1 +1,68 @@
-{"name":"Taalif NG","short_name":"Taalif","description":"Learning. Empowering. Transforming.","start_url":"./","scope":"./","display":"standalone","background_color":"#F5F3ED","theme_color":"#102D35","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+ "name": "Taalif NG",
+ "short_name": "Taalif",
+ "description": "Learning. Empowering. Transforming. Assessments, course guidance, CBT practice and counselling.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F5F3ED",
+ "theme_color": "#102D35",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "/",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "education"
+ ],
+ "shortcuts": [
+  {
+   "name": "Assessment",
+   "url": "./#assess",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "CBT practice",
+   "url": "./#cbt",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Course Compass",
+   "url": "./#compass",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

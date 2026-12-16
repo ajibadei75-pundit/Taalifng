@@ -9,22 +9,26 @@
 <meta property="og:description" content="Training, CBT practice, a resource library and opportunities for educators and students.">
 <meta property="og:type" content="website">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://gtggukglyxhrrjlduduk.supabase.co" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Taalif NG","url":"https://taalifng.vercel.app/","slogan":"Learning. Empowering. Transforming.","description":"Teacher training, student support, CBT exam practice, digital skills and scholarships across Nigeria.","identifier":"RC 9893040","areaServed":"NG"}</script>
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Taalif NG">
 <title>Taalif NG – Learning. Empowering. Transforming.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
+<div id="flash" hidden role="status"><span id="flt"></span><button id="flx" type="button" aria-label="Dismiss announcement">&times;</button></div>
 <noscript><p style="padding:16px;text-align:center">Taalif NG needs JavaScript for the portal and practice tools.</p></noscript>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lg" viewBox="0 0 40 40"><rect x=".75" y=".75" width="38.5" height="38.5" rx="11" fill="#102D35" stroke="#D5A84B" stroke-width="1.5"/><path d="M8 16c4-2.4 8-2.2 12 .8 4-3 8-3.2 12-.8v12.5c-4-2.4-8-2.2-12 .8-4-3-8-3.2-12-.8z" fill="none" stroke="#F5F3ED" stroke-width="2.2" stroke-linejoin="round"/><path d="M20 16.8v12.5" stroke="#F5F3ED" stroke-width="2.2"/><circle cx="20" cy="9.5" r="3.4" fill="#D5A84B"/></symbol></svg>
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="Taalif NG home"><svg class="lm" aria-hidden="true"><use href="#lg"/></svg><span class="wm">Taalif <b>NG</b></span></a>
-<nav id="mn" aria-label="Main"><a href="#programmes">Programmes</a><a href="#match">Course Match</a><a href="#compass">Compass</a><a href="#counselling">Counselling</a><a href="#resources">Resources</a><a href="#partners">Partners</a><a href="#contact">Contact</a><a href="#faq" class="navlog">FAQs</a><a href="#login" class="navlog">Log in</a></nav>
+<nav id="mn" aria-label="Main"><a href="#about">About</a><a href="#programmes">Programmes</a><a href="#assess">Assessment</a><a href="#match">Course Match</a><a href="#compass">Compass</a><a href="#careers">Careers</a><a href="#cbt">CBT practice</a><a href="#grants">Grants</a><a href="#counselling">Counselling</a><a href="#resources">Resources</a><a href="#contact">Contact</a><a href="#gallery" class="navlog">Gallery</a><a href="#partners" class="navlog">Partners</a><a href="#faq" class="navlog">FAQs</a><a href="#login" class="navlog">Log in</a></nav>
 <button class="tg" id="tg" type="button" aria-label="Switch to night mode"><span id="ti" aria-hidden="true">☾</span><span id="tt">Night</span></button>
 <a class="btn hcta" href="#login">Log in</a>
 <button class="mb" id="mb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mn"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
@@ -50,6 +54,12 @@
 <div class="trust"><div class="wrap"><ul><li>Free, paid and sponsored places</li><li>Payments in naira (NGN)</li><li>Verifiable certificates</li><li>Starting in Oyo State</li></ul></div></div>
 
 <section class="show" id="showcase" aria-roledescription="carousel" aria-label="Highlights"><div class="wrap sl"><div class="sl-t"><div id="slt" aria-live="polite"></div><div class="sl-c"><button class="mini" id="slp" type="button" aria-label="Previous slide">&larr;</button><span id="sld" class="dots"></span><button class="mini" id="sln" type="button" aria-label="Next slide">&rarr;</button></div></div><div class="sl-i"><img id="si1" alt="" width="400" height="300"><img id="si2" alt="" width="400" height="300"></div></div></section>
+
+<section class="sec" id="about"><div class="wrap"><h2>About Taalif NG</h2><p class="sub" id="ab-story"></p><div class="cards"><article class="card"><h3>Our mission</h3><p id="ab-mission"></p></article><article class="card"><h3>Our vision</h3><p id="ab-vision"></p></article></div><h3 class="sh">What we stand for</h3><div class="cards" id="ab-values"></div></div></section>
+
+<section class="sec band" id="impact"><div class="wrap"><h2>Our impact and how we measure it</h2><p class="sub">We track a small set of clear indicators and report them honestly, with learners’ privacy protected.</p><div class="kp" id="imp-stats"></div><p class="hint" id="imp-none" style="text-align:center">We publish our impact figures here as programmes complete.</p><h3 class="sh">How change happens</h3><ol class="steps"><li><b>We equip</b><span>Training, resources and guidance for educators and students.</span></li><li><b>People apply it</b><span>Teachers improve their practice; students prepare and choose well.</span></li><li><b>Results follow</b><span>Better learning, more completed courses and more opportunities taken.</span></li><li><b>Communities benefit</b><span>Stronger schools and learners who can reach their next step.</span></li></ol><h3 class="sh">What we measure</h3><div class="cards" id="imp-ind"></div></div></section>
+
+<section class="sec band start" id="start"><div class="wrap"><span class="kicker">Start here</span><h2>Three steps to your next step</h2><p class="sub">Whether you are a school leaver, a student or a teacher, you can begin without an account. Sign in to save your results.</p><div class="cards start-cards"><a class="card st" href="#assess"><span class="num">1</span><h3>Discover your strengths</h3><p>An 8-minute assessment of how you think and what you enjoy.</p></a><a class="card st" href="#compass"><span class="num">2</span><h3>Choose a course</h3><p>Compare courses, see careers and the subjects each one needs.</p></a><a class="card st" href="#cbt"><span class="num">3</span><h3>Practise for your exams</h3><p>Timed CBT practice with a review and topic results.</p></a></div></div></section>
 
 <section class="sec" id="audiences"><div class="wrap">
 <h2>One platform, two kinds of learner</h2>
@@ -77,13 +87,25 @@
 
 <section class="sec" id="match"><div class="wrap"><h2>Course Match</h2><p class="sub">Answer four quick questions and see which university courses fit your interests, strengths and goals.</p><div class="mcard card" id="mq"></div><div id="mr"></div></div></section>
 
-<section class="sec band" id="compass"><div class="wrap"><h2>Course Compass</h2><p class="sub">Look up the subjects, careers and duration for a course, or start from your subjects and see which courses you can aim for.</p><div class="filters" role="group" aria-label="Compass mode"><button class="chip" type="button" data-m="0" aria-pressed="true">I know a course</button><button class="chip" type="button" data-m="1" aria-pressed="false">I know my subjects</button></div><div id="cp"></div></div></section>
+<section class="sec band" id="compass"><div class="wrap"><h2>Course Compass</h2><p class="sub">Look up the subjects, careers and duration for a course, or start from your subjects and see which courses you can aim for.</p><div class="filters" role="group" aria-label="Compass mode"><button class="chip" type="button" data-m="0" aria-pressed="true">I know a course</button><button class="chip" type="button" data-m="1" aria-pressed="false">I know my subjects</button><button class="chip" type="button" data-m="2" aria-pressed="false">Compare courses</button></div><div id="cp"></div></div></section>
+
+<section class="sec band" id="grants"><div class="wrap"><h2>Grants and scholarships</h2><p class="sub">Apply for funded places. Every application is checked against published criteria before it can be approved.</p><div class="cards" id="gl"></div></div></section>
+
+<section class="sec" id="assess"><div class="wrap"><h2>Ability and interest assessment</h2><p class="sub">Answer one question at a time. Your results suggest fields, courses and careers to explore. They are guidance, not a diagnosis.</p><div id="asb" class="as-wrap"></div></div></section>
+
+<section class="sec band" id="careers"><div class="wrap"><h2>Job Compass and Skill Match</h2><p class="sub">Explore careers and the courses that lead to them, then see which skills to build first.</p><div id="jcb"></div><h3 class="sh">Skill Match</h3><div id="skb"></div></div></section>
+
+<section class="sec" id="finder"><div class="wrap"><h2>Course finder by results</h2><p class="sub">Enter your exam results and see the courses they qualify you for, and the schools Taalif has checked.</p><div id="fdb"></div></div></section>
+
+<section class="sec" id="cbt"><div class="wrap"><h2>CBT practice</h2><p class="sub">Practise under timed, exam-style conditions. Sign in to keep a record of your scores.</p><div id="cbb" class="cbt-wrap"></div></div></section>
 
 <section class="sec" id="counselling"><div class="wrap"><h2>Counselling and mentoring</h2><p class="sub">Talk to a trained counsellor about courses, careers, study habits or school life. Sessions are private, and a guardian is involved where the learner is under 18.</p>
 <div class="split"><div class="stack"><article class="card"><h3>Academic counselling</h3><p>Choose subjects, plan revision and prepare for JAMB, WAEC and NECO.</p></article><article class="card"><h3>Career guidance</h3><p>Match your strengths to courses and careers, and plan your next steps.</p></article><article class="card"><h3>Personal support</h3><p>Stress, motivation and confidence. This is guidance, not therapy. If anyone is in immediate danger, contact local emergency services.</p></article></div>
 <form class="card" id="cb"><h3>Book a session</h3><label>Full name<input name="n" required autocomplete="name"></label><label>Email<input name="e" type="email" required autocomplete="email"></label><label>Phone<input name="ph" type="tel" autocomplete="tel"></label><label>Type of counselling<select name="ty"><option>Academic</option><option>Career</option><option>Personal support</option></select></label><label>Mode<select name="md"><option>Online</option><option>In person</option></select></label><label>Preferred date<input name="d" type="date" required></label><label>What would you like to talk about?<textarea name="m" rows="3"></textarea></label><button class="btn" type="submit">Request session</button><p id="cbm" role="status" class="note-s"></p></form></div></div></section>
 
-<section class="sec band" id="resources"><div class="wrap"><h2>Resource library</h2><p class="sub">Study guides, templates and teaching tools. Open one to read it or download a copy, and save the ones you want to find again.</p><div class="filters"><input type="search" id="rs" placeholder="Search resources" aria-label="Search resources"><span id="rt2" style="display:contents"></span></div><div class="cards" id="rl2"></div></div></section>
+<section class="sec band" id="resources"><div class="wrap"><h2>Resource library</h2><p class="sub">Study guides, templates and teaching tools. Open one to read it or download a copy, and save the ones you want to find again.</p><div class="libbar"><input type="search" id="rs" placeholder="Search resources" aria-label="Search resources"><select id="rtp" aria-label="Type"></select><select id="rtc" aria-label="Topic"></select><select id="rta" aria-label="Audience"></select><select id="rso" aria-label="Sort"><option value="new">Newest first</option><option value="az">A to Z</option><option value="saved">Saved first</option></select></div><p class="hint" id="rcnt" style="text-align:center"></p><div class="cards" id="rl2"></div></div></section>
+
+<section class="sec" id="gallery"><div class="wrap"><h2>Gallery</h2><p class="sub">Moments from our trainings, workshops and events.</p><div class="gal" id="gal"></div></div></section>
 
 <section class="sec" id="modules"><div class="wrap">
 <h2>Everything under one account</h2>
@@ -108,13 +130,13 @@
 <li><b>Get certified</b><span>Eligible learners receive a certificate anyone can verify online.</span></li>
 </ol></div></section>
 
-<section class="sec" id="partners"><div class="wrap">
-<div class="partner">
-<div><h2 style="font-size:clamp(26px,3.4vw,36px)">Train a whole school or sponsor a learner</h2>
-<p>Schools get private cohorts and reports that leave out unnecessary personal data. Sponsors get a clear record of where funds go and privacy-safe impact reports.</p>
-<a class="btn" href="#contact">Start an enquiry</a></div>
-<div><p><b>Institutions</b><br>Invite staff, track attendance and completion, and receive authorised reports.</p><p><b>Sponsors and CSR partners</b><br>Fund scholarships or programmes with restrictions recorded and expenditure reconciled.</p></div>
-</div></div></section>
+<section class="sec" id="team" hidden><div class="wrap"><h2>Leadership and team</h2><p class="sub">The people accountable for our programmes and funds.</p><div id="tm"></div></div></section>
+
+<section class="sec band" id="accountability"><div class="wrap"><h2>Governance and accountability</h2><p class="sub">How we are registered, how we are run, and the documents and policies you can check.</p><div class="split"><div class="card"><h3>Organisation facts</h3><dl class="facts2" id="acc-facts"></dl></div><div class="card"><h3>Policies</h3><div class="opts"><button type="button" class="chip" data-legal="privacy">Privacy</button><button type="button" class="chip" data-legal="terms">Terms of use</button><button type="button" class="chip" data-legal="refund">Refunds</button><button type="button" class="chip" data-legal="safeguarding">Safeguarding</button><button type="button" class="chip" data-legal="integrity">Anti-fraud and conflicts</button><button type="button" class="chip" data-legal="selection">Grant selection</button><button type="button" class="chip" data-legal="complaints">Complaints</button></div><h3 style="margin-top:6px">Documents</h3><div id="acc-docs"></div></div></div><p style="text-align:center;margin-top:24px"><button class="btn ghost" type="button" data-concern>Report a concern</button></p></div></section>
+
+<section class="sec" id="voices" hidden><div class="wrap"><h2>What people say</h2><div class="cards" id="vq"></div></div></section>
+
+<section class="sec band" id="partners"><div class="wrap"><h2>Partner with us or fund a learner</h2><p class="sub">Foundations, companies, schools and individuals work with us to open places for educators and students. Funds are recorded, restrictions respected, and impact reported with learners’ privacy protected.</p><div class="split"><div class="stack"><article class="card"><h3>Fund scholarships and grants</h3><p>Open funded places under published eligibility and selection rules.</p></article><article class="card"><h3>Sponsor a training cohort</h3><p>Fund teacher training or a student programme and receive a privacy-safe impact report.</p></article><article class="card"><h3>Train your school or company</h3><p>Private cohorts for your staff, with attendance and completion reports.</p></article></div><form class="card" id="pf"><h3>Start a conversation</h3><label>Your name<input name="n" required maxlength="120" autocomplete="name"></label><label>Organisation (optional)<input name="o" maxlength="160" autocomplete="organization"></label><label>Email<input name="e" type="email" required autocomplete="email"></label><label>Phone (optional)<input name="p" type="tel" maxlength="40" autocomplete="tel"></label><label>I am interested in<select name="i"><option>Funding scholarships or grants</option><option>Sponsoring a training cohort</option><option>Training my school or company</option><option>A partnership or collaboration</option><option>Something else</option></select></label><label>Message<textarea name="m" rows="3" maxlength="3000"></textarea></label><button class="btn" type="submit">Send message</button><p id="pfm" class="note-s" role="status"></p></form></div><div class="logos" id="pt-logos" hidden></div></div></section>
 
 <section class="sec band" id="faq"><div class="wrap" style="max-width:820px">
 <h2 style="margin-bottom:20px">Frequently asked questions</h2>
@@ -129,7 +151,7 @@
 <section class="sec" id="contact"><div class="wrap" style="max-width:640px">
 <h2 style="margin-bottom:8px">Contact us</h2>
 <p class="sub" style="margin-bottom:22px">Tell us what you need and the right team will reply.</p>
-<form id="cf">
+<div class="cinfo" id="cinfo" hidden></div><form id="cf">
 <label>Full name<input required name="n" autocomplete="name"></label>
 <label>Email<input required type="email" name="e" autocomplete="email"></label>
 <label>I am enquiring as<select name="r"><option>Teacher or educator</option><option>Student or parent</option><option>School or institution</option><option>Sponsor or partner</option></select></label>
@@ -142,23 +164,48 @@
 <footer><div class="wrap">
 <div class="g">
 <div><a class="logo" href="#top" aria-label="Taalif NG home"><svg class="lm" aria-hidden="true"><use href="#lg"/></svg><span class="wm">Taalif <b>NG</b></span></a><p style="margin-top:14px">Education and professional development for educators and students across Nigeria. Learning. Empowering. Transforming.</p></div>
-<div><h3>Explore</h3><a href="#programmes">Programmes</a><a href="#modules">Platform</a><a href="#apply">How to apply</a><a href="#faq">FAQs</a></div>
-<div><h3>Organisation</h3><a href="#partners">Partnerships</a><a href="#contact">Contact</a><a href="#top">Back to top</a></div>
+<div><h3>Explore</h3><a href="#programmes">Programmes</a><a href="#modules">Platform</a><a href="#apply">How to apply</a><a href="#match">Course Match</a><a href="#resources">Resources</a><a href="#gallery">Gallery</a><a href="#faq">FAQs</a></div>
+<div><h3>Organisation</h3><a href="#about">About us</a><a href="#impact">Our impact</a><a href="#accountability">Governance</a><a href="#partners">Partnerships</a><a href="#contact">Contact</a><a href="#top">Back to top</a></div>
 </div>
-<div class="rc"><span>© 2026 Taalif NG. All rights reserved.</span><span>RC Number: 9893040</span></div>
+<div class="rc"><span>© 2026 Taalif NG. All rights reserved.</span><span class="legal"><a href="#" data-legal="privacy">Privacy</a><a href="#" data-legal="terms">Terms</a><a href="#" data-legal="refund">Refunds</a></span><span>RC Number: 9893040</span></div>
 <div class="wrap" style="margin-top:16px"><button class="btn ghost" id="inst" type="button" hidden>Install the app</button></div></footer></div>
 <dialog id="dlg" aria-label="Details"></dialog>
+<div id="toasts" aria-live="polite"></div>
 <div id="off" role="status" hidden>You are offline. Saved pages still work, but sign-in and payments need a connection.</div>
-<div id="auth" hidden><div class="wrap authw"><div class="acard"><h1>Sign in</h1><p>Select your role, then enter your details.</p><div class="roles" id="rl"></div><form id="lf"><label id="nm" hidden>Full name<input id="fn" autocomplete="name"></label><label>Email<input id="em" type="email" required autocomplete="username"></label><label>Password<input id="pw" type="password" required autocomplete="current-password"></label><p id="le" role="alert"></p><button class="btn" type="submit" id="sb2">Sign in</button></form><p class="hint" id="lh" style="margin:14px 0 0">Prototype only. Use the email filled in for your role and the password <b>demo1234</b>. Real accounts and permissions need the Supabase backend from the blueprint.</p></div></div></div>
+<div id="auth" hidden><div class="wrap authw"><div class="acard"><h1>Sign in</h1><p>Select your role, then enter your details.</p><div class="roles" id="rl"></div><form id="lf"><label id="nm" hidden>Full name<input id="fn" autocomplete="name"></label><label>Email<input id="em" type="email" required autocomplete="username"></label><label>Password<input id="pw" type="password" required autocomplete="current-password"></label><p id="le" role="alert"></p><button class="btn" type="submit" id="sb2">Sign in</button></form><p class="lx"><button type="button" class="mini" id="pwt">Show password</button><button type="button" class="mini" id="fpb" hidden>Forgot password?</button><a class="mini" href="#top">Back to website</a></p><p class="hint" id="lh" style="margin:14px 0 0">Prototype only. Use the email filled in for your role and the password <b>demo1234</b>. Real accounts and permissions need the Supabase backend from the blueprint.</p></div></div></div>
 <div id="portal" hidden><div id="ov" hidden></div><aside id="sb" aria-label="Portal menu"><a class="logo" href="#top" aria-label="Taalif NG website"><svg class="lm" aria-hidden="true"><use href="#lg"/></svg><span class="wm">Taalif <b>NG</b></span></a><nav id="sn" aria-label="Sections"></nav><div id="su" style="margin-top:auto;font-size:13px;color:#a9bcb9;overflow-wrap:anywhere"></div></aside><div class="pm"><div class="pt"><button class="mini sm" id="sbt" type="button" aria-label="Open menu">Menu</button><h1 id="pttl"></h1><button class="mini" id="tgp" type="button">Theme</button><a class="mini" href="#top" style="text-decoration:none;color:inherit">Website</a><button class="mini" id="lo" type="button">Log out</button></div><div class="pcon" id="pc"></div></div></div>
 
 <script src="js/config.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+<script src="js/courses.js" defer></script>
 <script src="js/data.js" defer></script>
 <script src="js/site.js" defer></script>
 <script src="js/features.js" defer></script>
 <script src="js/supabase-client.js" defer></script>
 <script src="js/events.js" defer></script>
+<script src="js/resources.js" defer></script>
+<script src="js/ui2.js" defer></script>
+<script src="js/admin2.js" defer></script>
+<script src="js/lms.js" defer></script>
+<script src="js/grants.js" defer></script>
+<script src="js/org.js" defer></script>
+<script src="js/content.js" defer></script>
+<script src="js/student.js" defer></script>
+<script src="js/budget-core.js" defer></script>
+<script src="js/budget.js" defer></script>
+<script src="js/assess-core.js" defer></script>
+<script src="js/assess.js" defer></script>
+<script src="js/careers.js" defer></script>
+<script src="js/cbt.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/notify.js" defer></script>
+<script src="js/bulk-core.js" defer></script>
+<script src="js/admin3.js" defer></script>
+<script src="js/welcome.js" defer></script>
+<script src="js/finder-core.js" defer></script>
+<script src="js/finder.js" defer></script>
+<script src="js/ai.js" defer></script>
+<script src="js/auth-extras.js" defer></script>
 <script src="js/ui.js" defer></script>
 <script src="js/portal.js" defer></script>
 <script src="js/pwa.js" defer></script>

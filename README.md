@@ -41,3 +41,28 @@ The Taalif NG project (gtggukglyxhrrjlduduk, eu-west-2) already has the schema a
 
 ## Programmes and events (admin)
 Sign in as administrator, open "Programmes and events", and choose Create programme. Set the title, date, venue or link, fee (0 = free, or tick Sponsored), number of seats, payment details and extra registration questions. Each programme gets a registration link (use Copy link) such as `https://your-site/#event-your-programme-123`. Every reservation reduces the seats left; when the last seat is taken the programme leaves the public list and its link says it is fully booked. Removing a registration frees the seat. Registrants can be marked paid and exported as CSV. Paid programmes show your payment details after registering; online card payment (Paystack) needs a server function and is not included yet.
+
+## Easier programme creation, resources and payments
+- Programmes: a 3-step guided form with templates, one-click seat and fee options, suggested sign-up questions, a live summary, duplicate, and a share screen (copy link, WhatsApp) after saving.
+- Resources: filter by type, topic and audience, sort, save, read and download. Admins add resources (text or link) under "Resource library".
+- Online payments: see PAYMENTS.md and the functions in supabase/functions.
+
+## Roles, announcements, gallery and assignments
+- Sign in with a real account. Administrators open Users and roles to make someone a Tutor, Counsellor, Institution or Sponsor. New accounts start as learners.
+- Announcements: post flash news that shows as a banner at the top of the website.
+- Gallery: upload photos (stored in Supabase Storage) that appear in the website gallery.
+- Assignments: tutors and administrators create and grade; learners submit written answers or a file. Files are stored privately and opened with short-lived links.
+- My account: every role can update their details and change their password.
+- A first administrator account is created in SQL (see the notes in your hand-over message). Never ship a shared default password in this repository.
+
+## Contact buttons and password reset
+- In `js/config.js` set `email` and `whatsapp` (digits with country code, for example 2348012345678) to show a WhatsApp button and your email in the footer.
+- Password reset: in Supabase > Authentication > URL Configuration, set the Site URL to your website address and add it under Redirect URLs. The sign-in page then offers "Forgot password?".
+- The privacy, terms and refund texts are general templates. Have a qualified lawyer review and adjust them (especially the refund timings).
+
+## Grants and Course Compass
+- Grants: administrators create grants (places, amount, deadline, who can apply) under Grants, then review applications under Grant reviews. A grant can only be approved after all four checks (eligibility, documents, identity, no conflict of interest) are ticked and while funded places remain. Rejecting needs a written reason. Applicants must sign in to apply and track results under My grants.
+- Course Compass: 24 courses with what you study, skills, careers, professional bodies, related courses, a subject-based finder that also shows courses one subject away, and side-by-side comparison. Course details are in js/courses.js; review them each JAMB year.
+
+## Funder readiness
+See GRANT_READINESS.md. In the admin area open Funder readiness for a live checklist, Site content to add contact details, team, impact figures, partners, documents and testimonials, and Funder enquiries for messages and reported concerns.

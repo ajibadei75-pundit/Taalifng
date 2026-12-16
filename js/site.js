@@ -2,7 +2,7 @@
 (function(){
 var root=document.documentElement,tg=document.getElementById('tg'),ti=document.getElementById('ti'),tt=document.getElementById('tt');
 function cur(){var t=root.getAttribute('data-theme');return t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}
-function paint(){var d=cur()==='dark';ti.textContent=d?'☀':'☾';tt.textContent=d?'Day':'Night';tg.setAttribute('aria-label',d?'Switch to day mode':'Switch to night mode')}
+function paint(){var d=cur()==='dark',L=window.TQI18n?null:null;ti.textContent=d?'☀':'☾';tt.textContent=window.TQI18n?TQI18n.t(d?'theme_day':'theme_night'):(d?'Day':'Night');tg.setAttribute('aria-label',d?'Switch to day mode':'Switch to night mode');window.TQPaintTheme=paint}
 try{var s=localStorage.getItem('taalif-theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
 paint();
 tg.onclick=function(){var n=cur()==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('taalif-theme',n)}catch(e){}paint()};
