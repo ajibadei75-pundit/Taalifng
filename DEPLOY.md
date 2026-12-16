@@ -82,3 +82,9 @@ Not included: AI-generated advice (needs a server key), salary ranges and studen
 - A final design layer (css/system.css) sets the spacing scale, corner radii, button heights and focus rings.
 - Logo used consistently in the header, footer and welcome screen.
 - Checked: no horizontal overflow and no errors on desktop, phone and dark theme.
+
+## Redesign (colour, header, layout)
+- Palette: deep teal, warm gold and ivory, with light and dark themes. Contrast checked for text and buttons.
+- Header: five main links (Programmes, Assessment, Course Match, Careers, Resources) and a More menu for the rest. Log in is one button. Below 1380px the links move into the menu.
+- Fit checked at 1920, 1366, 1280, 390 (phone) and dark theme: no horizontal scroll, no page errors.
+- Redeploy: the live site still shows the earlier build. Upload this zip to see the new design.
