@@ -88,3 +88,9 @@ Not included: AI-generated advice (needs a server key), salary ranges and studen
 - Header: five main links (Programmes, Assessment, Course Match, Careers, Resources) and a More menu for the rest. Log in is one button. Below 1380px the links move into the menu.
 - Fit checked at 1920, 1366, 1280, 390 (phone) and dark theme: no horizontal scroll, no page errors.
 - Redeploy: the live site still shows the earlier build. Upload this zip to see the new design.
+
+## Course Compass v2
+- Search any course, career or skill. Filter by field. Tabs for overview, subjects, skills, roadmap and careers. Compare up to three courses.
+- Tech skills and a 12-month roadmap for each field, using free resources (Khan Academy, freeCodeCamp, Google Digital Garage, Microsoft Learn, Kaggle Learn, Harvard CS50, MDN, Elements of AI). Check each resource page before sending students.
+- Courses not in the list: "Get an unverified AI overview" (marked unverified) or "Request this course". Requests are saved to course_requests. An admin page for reviewing requests is not built yet.
+- Database: course_requests table added, anyone can submit, only administrators can read.
