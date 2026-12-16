@@ -75,3 +75,10 @@ Not included: AI-generated advice (needs a server key), salary ranges and studen
 - Access rules re-tested after the merge: students see only their own grades and profile, and only published questions.
 - Package scan: no service keys or live secret keys in the files (the only key in the site is the publishable key).
 - Unit tests: budget, assessment, bulk import, finder (all pass). Browser tests: navigation, profile, budget, assessment, CBT, finder, language, AI button payload (all pass).
+
+## Design system release
+- One type system: Plus Jakarta Sans for headings and buttons, Inter for body text. Fraunces and Manrope removed.
+- One icon set (24px grid, 2px stroke) for theme, arrows, back-to-top and checkmarks. Text symbols removed.
+- A final design layer (css/system.css) sets the spacing scale, corner radii, button heights and focus rings.
+- Logo used consistently in the header, footer and welcome screen.
+- Checked: no horizontal overflow and no errors on desktop, phone and dark theme.

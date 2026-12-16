@@ -25,7 +25,7 @@ $('gallery').addEventListener('click',function(e){var b=e.target.closest('[data-
 document.addEventListener('click',function(e){var b=e.target.closest('[data-gv]');if(b)view(+b.dataset.gv)});
 TQ.galleryReload=loadG;
 /* back to top */
-var bt=document.createElement('button');bt.id='btt';bt.type='button';bt.setAttribute('aria-label','Back to top');bt.innerHTML='&uarr;';bt.hidden=true;document.body.appendChild(bt);
+var bt=document.createElement('button');bt.id='btt';bt.type='button';bt.setAttribute('aria-label','Back to top');bt.innerHTML='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg>';bt.hidden=true;document.body.appendChild(bt);
 bt.onclick=function(){scrollTo({top:0,behavior:'smooth'})};
 addEventListener('scroll',function(){bt.hidden=scrollY<700||document.body.classList.contains('inportal')},{passive:true});
 

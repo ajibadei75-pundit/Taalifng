@@ -1,0 +1,43 @@
+/* Taalif NG | Design system (final layer). One scale for spacing, radius, icons and type.
+   Heading font: Plus Jakarta Sans. Body font: Inter. Icons: 24px grid, 2px stroke, one set. */
+:root{
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;
+  --r-sm:8px;--r-md:12px;--r-lg:16px;--r-xl:24px;
+  --icon:20px;--icon-lg:28px;
+  --shadow-1:0 1px 2px rgba(16,45,53,.06),0 8px 20px rgba(16,45,53,.07);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+html{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+h1,h2,h3,h4,.sh,summary,.btn,.mini,.chip,.wm,.kicker{font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif}
+h1{font-weight:800;letter-spacing:-.02em;line-height:1.1}
+h2{font-weight:800;letter-spacing:-.015em;line-height:1.15}
+h3{font-weight:700;line-height:1.25}
+h4{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+p{line-height:1.65}
+/* icons */
+.ico,.ico svg,svg.ico{width:var(--icon);height:var(--icon);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;display:inline-block;vertical-align:middle}
+#tg .ico,#ti.ico{width:18px;height:18px}
+#btt .ico{width:20px;height:20px}
+/* radius and shadow scale */
+.card,.jc,.opt,.cbt-o,.subj,.rv,.notice,.bgt-res,.fd-res,.acard{border-radius:var(--r-lg)}
+.card{box-shadow:var(--shadow-1)}
+.btn,.mini,.chip,.lang,.tg{border-radius:999px}
+.btn{border-radius:var(--r-md)}
+.chip{border-radius:999px}
+/* spacing rhythm */
+section.sec{padding:var(--s8) 0}
+@media(max-width:600px){section.sec{padding:var(--s7) 0}}
+.sec .sub{margin-bottom:var(--s6)}
+.cards{gap:var(--s5)}
+.card{padding:var(--s5)}
+@media(min-width:900px){.card{padding:var(--s6)}}
+/* buttons: one height scale */
+.btn{min-height:48px;padding:12px 24px;font-size:15px;font-weight:700;letter-spacing:0}
+.btn.sm,.btn.sm.sec{min-height:40px;padding:8px 18px;font-size:14px}
+.mini{min-height:36px;font-size:13px;font-weight:600}
+.btn:focus-visible,.mini:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+/* header balance */
+header .nav{gap:var(--s4)}
+nav a{font-weight:600}
+/* reduced motion */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

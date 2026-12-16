@@ -6,7 +6,7 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
-h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.2;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;line-height:1.2;margin:0;letter-spacing:-.02em;text-wrap:balance}
 h3{font-weight:700}
 a{color:var(--link)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
@@ -19,14 +19,14 @@ header{position:sticky;top:0;z-index:20;background:var(--hero);color:#F5F3ED;pad
 .nav{display:flex;align-items:center;gap:20px;height:64px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#F5F3ED;flex:none}
 .lm{width:40px;height:40px;flex:none}
-.wm{font:800 21px/1 Manrope,sans-serif;letter-spacing:-.02em}
+.wm{font:800 21px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em}
 .wm b{color:var(--gold);font-weight:800}
 header nav{margin-left:auto;display:flex;gap:4px}
 header nav a{color:#d9e2e0;text-decoration:none;font-size:14.5px;font-weight:500;padding:8px 11px;border-radius:8px}
 header nav a:hover{background:rgba(255,255,255,.1)}
 .tg{border:1px solid rgba(213,168,75,.6);background:transparent;color:#F5F3ED;border-radius:999px;height:40px;min-width:92px;padding:0 14px;font:600 13px Inter;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;flex:none}
 .tg:hover{background:rgba(213,168,75,.15)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;background:var(--gold);color:#102D35;font:700 15px/1.2 Manrope,sans-serif;padding:12px 22px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;background:var(--gold);color:#102D35;font:700 15px/1.2 'Plus Jakarta Sans',sans-serif;padding:12px 22px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;text-align:center}
 .btn:hover{filter:brightness(1.07)}
 .btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
 .hcta{min-height:40px;padding:8px 18px;font-size:14px}
@@ -82,11 +82,11 @@ section{padding:clamp(48px,8vw,80px) 0}
 .prog .btn{margin-top:auto;font-size:14px;min-height:42px}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;padding:0;list-style:none}
 .steps li{counter-increment:s;position:relative;padding-top:52px}
-.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#102D35;font:800 17px Manrope;display:grid;place-items:center}
-.steps b{font:700 17px Manrope;display:block;margin-bottom:4px}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#102D35;font:800 17px 'Plus Jakarta Sans';display:grid;place-items:center}
+.steps b{font:700 17px 'Plus Jakarta Sans';display:block;margin-bottom:4px}
 .steps span{color:var(--mute);font-size:15px}
 details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font:700 17px Manrope;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary{cursor:pointer;font:700 17px 'Plus Jakarta Sans';list-style:none;display:flex;justify-content:space-between;gap:12px}
 summary::after{content:"+";color:var(--em);font-size:22px;line-height:1}
 details[open] summary::after{content:"–"}
 details p{margin:10px 0 0;color:var(--mute);max-width:70ch}
@@ -129,7 +129,7 @@ body.inportal header{display:none}
 #ov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:25}
 .kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:18px}
 .k{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
-.k b{display:block;font:800 28px Manrope;color:var(--em)}
+.k b{display:block;font:800 28px 'Plus Jakarta Sans';color:var(--em)}
 .k span{color:var(--mute);font-size:14px}
 .tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:16px}
 table{width:100%;border-collapse:collapse;font-size:14.5px}

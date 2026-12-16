@@ -17,11 +17,22 @@
 <meta name="apple-mobile-web-app-title" content="Taalif NG">
 <title>Taalif NG – Learning. Empowering. Transforming.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 <link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/system.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+</defs></svg>
 <a class="skip" href="#top">Skip to content</a>
 <div id="flash" hidden role="status"><span id="flt"></span><button id="flx" type="button" aria-label="Dismiss announcement">&times;</button></div>
 <noscript><p style="padding:16px;text-align:center">Taalif NG needs JavaScript for the portal and practice tools.</p></noscript>
@@ -29,7 +40,7 @@
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="Taalif NG home"><svg class="lm" aria-hidden="true"><use href="#lg"/></svg><span class="wm">Taalif <b>NG</b></span></a>
 <nav id="mn" aria-label="Main"><a href="#about">About</a><a href="#programmes">Programmes</a><a href="#assess">Assessment</a><a href="#match">Course Match</a><a href="#compass">Compass</a><a href="#careers">Careers</a><a href="#cbt">CBT practice</a><a href="#grants">Grants</a><a href="#counselling">Counselling</a><a href="#resources">Resources</a><a href="#contact">Contact</a><a href="#gallery" class="navlog">Gallery</a><a href="#partners" class="navlog">Partners</a><a href="#faq" class="navlog">FAQs</a><a href="#login" class="navlog">Log in</a></nav>
-<button class="tg" id="tg" type="button" aria-label="Switch to night mode"><span id="ti" aria-hidden="true">☾</span><span id="tt">Night</span></button>
+<button class="tg" id="tg" type="button" aria-label="Switch to night mode"><span id="ti" class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-moon"/></svg></span><span id="tt">Night</span></button>
 <a class="btn hcta" href="#login">Log in</a>
 <button class="mb" id="mb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mn"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 </div></header>
@@ -53,7 +64,7 @@
 
 <div class="trust"><div class="wrap"><ul><li>Free, paid and sponsored places</li><li>Payments in naira (NGN)</li><li>Verifiable certificates</li><li>Starting in Oyo State</li></ul></div></div>
 
-<section class="show" id="showcase" aria-roledescription="carousel" aria-label="Highlights"><div class="wrap sl"><div class="sl-t"><div id="slt" aria-live="polite"></div><div class="sl-c"><button class="mini" id="slp" type="button" aria-label="Previous slide">&larr;</button><span id="sld" class="dots"></span><button class="mini" id="sln" type="button" aria-label="Next slide">&rarr;</button></div></div><div class="sl-i"><img id="si1" alt="" width="400" height="300"><img id="si2" alt="" width="400" height="300"></div></div></section>
+<section class="show" id="showcase" aria-roledescription="carousel" aria-label="Highlights"><div class="wrap sl"><div class="sl-t"><div id="slt" aria-live="polite"></div><div class="sl-c"><button class="mini" id="slp" type="button" aria-label="Previous slide"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-left"/></svg></button><span id="sld" class="dots"></span><button class="mini" id="sln" type="button" aria-label="Next slide"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-right"/></svg></button></div></div><div class="sl-i"><img id="si1" alt="" width="400" height="300"><img id="si2" alt="" width="400" height="300"></div></div></section>
 
 <section class="sec" id="about"><div class="wrap"><h2>About Taalif NG</h2><p class="sub" id="ab-story"></p><div class="cards"><article class="card"><h3>Our mission</h3><p id="ab-mission"></p></article><article class="card"><h3>Our vision</h3><p id="ab-vision"></p></article></div><h3 class="sh">What we stand for</h3><div class="cards" id="ab-values"></div></div></section>
 
